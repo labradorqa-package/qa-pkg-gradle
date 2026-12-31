@@ -1,0 +1,10 @@
+[versions]
+snakeyaml = "1.26"
+log4j = "2.14.1"
+
+[libraries]
+snakeyaml = { module = "org.yaml:snakeyaml", version.ref = "snakeyaml" }
+log4j-slf4j = { module = "org.apache.logging.log4j:log4j-slf4j-impl", version.ref = "log4j" }
+commons-lang3 = { module = "org.apache.commons:commons-lang3", version = "3.18.0" }
+h2 = { module = "com.h2database:h2", version = "1.4.199" }
+junit = { module = "junit:junit", version = "4.12" }

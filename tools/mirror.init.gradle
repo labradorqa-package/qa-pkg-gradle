@@ -1,0 +1,8 @@
+// 정답 계산용: Maven Central 이 막힌 네트워크에서 Google 공개 미러로 받는다. 시드의 build.gradle 은 바꾸지 않는다.
+gradle.beforeProject { p ->
+    p.repositories.configureEach { r ->
+        if (r instanceof MavenArtifactRepository && r.url?.host == 'repo.maven.apache.org') {
+            r.url = new URI('https://maven-central.storage-download.googleapis.com/maven2/')
+        }
+    }
+}

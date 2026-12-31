@@ -1,0 +1,15 @@
+plugins {
+    id 'java'
+}
+
+repositories {
+    mavenCentral()
+}
+
+dependencies {
+    implementation libs.snakeyaml
+    implementation libs.log4j.slf4j
+    implementation libs.commons.lang3
+    runtimeOnly libs.h2
+    testImplementation libs.junit
+}

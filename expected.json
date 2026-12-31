@@ -1,0 +1,610 @@
+{
+  "note": "폴더별로 나와야 하는 패키지. scope=dev 는 개발용(테스트) 의존성이라 제외 설정이면 나오지 않는다. optional 은 버전 목록용(BOM)이라 나와도 되고 안 나와도 된다. vulnerable 은 OSV 에 취약점이 등록된 버전인지(2026-12-31 조회).",
+  "folders": {
+    "groovy-dsl": {
+      "packages": [
+        {
+          "name": "org.yaml:snakeyaml",
+          "version": "1.23",
+          "relation": "direct",
+          "scope": "prod",
+          "vulnerable": true
+        },
+        {
+          "name": "org.apache.logging.log4j:log4j-slf4j-impl",
+          "version": "2.14.1",
+          "relation": "direct",
+          "scope": "prod",
+          "vulnerable": false
+        },
+        {
+          "name": "org.slf4j:slf4j-api",
+          "version": "1.7.25",
+          "relation": "transitive",
+          "parent": "org.apache.logging.log4j:log4j-slf4j-impl",
+          "scope": "prod",
+          "vulnerable": false
+        },
+        {
+          "name": "org.apache.logging.log4j:log4j-api",
+          "version": "2.14.1",
+          "relation": "transitive",
+          "parent": "org.apache.logging.log4j:log4j-slf4j-impl",
+          "scope": "prod",
+          "vulnerable": true
+        },
+        {
+          "name": "org.apache.logging.log4j:log4j-core",
+          "version": "2.14.1",
+          "relation": "transitive",
+          "parent": "org.apache.logging.log4j:log4j-slf4j-impl",
+          "scope": "prod",
+          "vulnerable": true
+        },
+        {
+          "name": "org.apache.commons:commons-lang3",
+          "version": "3.18.0",
+          "relation": "direct",
+          "scope": "prod",
+          "vulnerable": false
+        },
+        {
+          "name": "com.h2database:h2",
+          "version": "1.4.199",
+          "relation": "direct",
+          "scope": "prod",
+          "vulnerable": true
+        },
+        {
+          "name": "junit:junit",
+          "version": "4.12",
+          "relation": "direct",
+          "scope": "dev",
+          "vulnerable": true
+        },
+        {
+          "name": "org.hamcrest:hamcrest-core",
+          "version": "1.3",
+          "relation": "transitive",
+          "parent": "junit:junit",
+          "scope": "dev",
+          "vulnerable": false
+        }
+      ]
+    },
+    "kotlin-dsl": {
+      "packages": [
+        {
+          "name": "org.yaml:snakeyaml",
+          "version": "1.24",
+          "relation": "direct",
+          "scope": "prod",
+          "vulnerable": true
+        },
+        {
+          "name": "org.apache.logging.log4j:log4j-slf4j-impl",
+          "version": "2.14.1",
+          "relation": "direct",
+          "scope": "prod",
+          "vulnerable": false
+        },
+        {
+          "name": "org.slf4j:slf4j-api",
+          "version": "1.7.25",
+          "relation": "transitive",
+          "parent": "org.apache.logging.log4j:log4j-slf4j-impl",
+          "scope": "prod",
+          "vulnerable": false
+        },
+        {
+          "name": "org.apache.logging.log4j:log4j-api",
+          "version": "2.14.1",
+          "relation": "transitive",
+          "parent": "org.apache.logging.log4j:log4j-slf4j-impl",
+          "scope": "prod",
+          "vulnerable": true
+        },
+        {
+          "name": "org.apache.logging.log4j:log4j-core",
+          "version": "2.14.1",
+          "relation": "transitive",
+          "parent": "org.apache.logging.log4j:log4j-slf4j-impl",
+          "scope": "prod",
+          "vulnerable": true
+        },
+        {
+          "name": "org.apache.commons:commons-lang3",
+          "version": "3.18.0",
+          "relation": "direct",
+          "scope": "prod",
+          "vulnerable": false
+        },
+        {
+          "name": "com.h2database:h2",
+          "version": "1.4.199",
+          "relation": "direct",
+          "scope": "prod",
+          "vulnerable": true
+        },
+        {
+          "name": "junit:junit",
+          "version": "4.12",
+          "relation": "direct",
+          "scope": "dev",
+          "vulnerable": true
+        },
+        {
+          "name": "org.hamcrest:hamcrest-core",
+          "version": "1.3",
+          "relation": "transitive",
+          "parent": "junit:junit",
+          "scope": "dev",
+          "vulnerable": false
+        }
+      ]
+    },
+    "variables": {
+      "packages": [
+        {
+          "name": "org.yaml:snakeyaml",
+          "version": "1.25",
+          "relation": "direct",
+          "scope": "prod",
+          "vulnerable": true
+        },
+        {
+          "name": "org.apache.logging.log4j:log4j-slf4j-impl",
+          "version": "2.14.1",
+          "relation": "direct",
+          "scope": "prod",
+          "vulnerable": false
+        },
+        {
+          "name": "org.slf4j:slf4j-api",
+          "version": "1.7.25",
+          "relation": "transitive",
+          "parent": "org.apache.logging.log4j:log4j-slf4j-impl",
+          "scope": "prod",
+          "vulnerable": false
+        },
+        {
+          "name": "org.apache.logging.log4j:log4j-api",
+          "version": "2.14.1",
+          "relation": "transitive",
+          "parent": "org.apache.logging.log4j:log4j-slf4j-impl",
+          "scope": "prod",
+          "vulnerable": true
+        },
+        {
+          "name": "org.apache.logging.log4j:log4j-core",
+          "version": "2.14.1",
+          "relation": "transitive",
+          "parent": "org.apache.logging.log4j:log4j-slf4j-impl",
+          "scope": "prod",
+          "vulnerable": true
+        },
+        {
+          "name": "org.apache.commons:commons-lang3",
+          "version": "3.18.0",
+          "relation": "direct",
+          "scope": "prod",
+          "vulnerable": false
+        },
+        {
+          "name": "com.h2database:h2",
+          "version": "1.4.199",
+          "relation": "direct",
+          "scope": "prod",
+          "vulnerable": true
+        },
+        {
+          "name": "junit:junit",
+          "version": "4.12",
+          "relation": "direct",
+          "scope": "dev",
+          "vulnerable": true
+        },
+        {
+          "name": "org.hamcrest:hamcrest-core",
+          "version": "1.3",
+          "relation": "transitive",
+          "parent": "junit:junit",
+          "scope": "dev",
+          "vulnerable": false
+        }
+      ]
+    },
+    "version-catalog": {
+      "packages": [
+        {
+          "name": "org.yaml:snakeyaml",
+          "version": "1.26",
+          "relation": "direct",
+          "scope": "prod",
+          "vulnerable": true
+        },
+        {
+          "name": "org.apache.logging.log4j:log4j-slf4j-impl",
+          "version": "2.14.1",
+          "relation": "direct",
+          "scope": "prod",
+          "vulnerable": false
+        },
+        {
+          "name": "org.slf4j:slf4j-api",
+          "version": "1.7.25",
+          "relation": "transitive",
+          "parent": "org.apache.logging.log4j:log4j-slf4j-impl",
+          "scope": "prod",
+          "vulnerable": false
+        },
+        {
+          "name": "org.apache.logging.log4j:log4j-api",
+          "version": "2.14.1",
+          "relation": "transitive",
+          "parent": "org.apache.logging.log4j:log4j-slf4j-impl",
+          "scope": "prod",
+          "vulnerable": true
+        },
+        {
+          "name": "org.apache.logging.log4j:log4j-core",
+          "version": "2.14.1",
+          "relation": "transitive",
+          "parent": "org.apache.logging.log4j:log4j-slf4j-impl",
+          "scope": "prod",
+          "vulnerable": true
+        },
+        {
+          "name": "org.apache.commons:commons-lang3",
+          "version": "3.18.0",
+          "relation": "direct",
+          "scope": "prod",
+          "vulnerable": false
+        },
+        {
+          "name": "com.h2database:h2",
+          "version": "1.4.199",
+          "relation": "direct",
+          "scope": "prod",
+          "vulnerable": true
+        },
+        {
+          "name": "junit:junit",
+          "version": "4.12",
+          "relation": "direct",
+          "scope": "dev",
+          "vulnerable": true
+        },
+        {
+          "name": "org.hamcrest:hamcrest-core",
+          "version": "1.3",
+          "relation": "transitive",
+          "parent": "junit:junit",
+          "scope": "dev",
+          "vulnerable": false
+        }
+      ]
+    },
+    "version-conflict": {
+      "packages": [
+        {
+          "name": "org.yaml:snakeyaml",
+          "version": "1.27",
+          "relation": "direct",
+          "scope": "prod",
+          "vulnerable": true
+        },
+        {
+          "name": "org.apache.logging.log4j:log4j-slf4j-impl",
+          "version": "2.14.1",
+          "relation": "direct",
+          "scope": "prod",
+          "vulnerable": false
+        },
+        {
+          "name": "org.slf4j:slf4j-api",
+          "version": "1.7.25",
+          "relation": "transitive",
+          "parent": "org.apache.logging.log4j:log4j-slf4j-impl",
+          "scope": "prod",
+          "vulnerable": false
+        },
+        {
+          "name": "org.apache.logging.log4j:log4j-api",
+          "version": "2.14.1",
+          "relation": "transitive",
+          "parent": "org.apache.logging.log4j:log4j-slf4j-impl",
+          "scope": "prod",
+          "vulnerable": true
+        },
+        {
+          "name": "org.apache.logging.log4j:log4j-core",
+          "version": "2.14.1",
+          "relation": "transitive",
+          "parent": "org.apache.logging.log4j:log4j-slf4j-impl",
+          "scope": "prod",
+          "vulnerable": true
+        },
+        {
+          "name": "org.apache.commons:commons-lang3",
+          "version": "3.18.0",
+          "relation": "direct",
+          "scope": "prod",
+          "vulnerable": false
+        },
+        {
+          "name": "com.h2database:h2",
+          "version": "1.4.199",
+          "relation": "direct",
+          "scope": "prod",
+          "vulnerable": true
+        },
+        {
+          "name": "com.fasterxml.jackson.dataformat:jackson-dataformat-yaml",
+          "version": "2.12.3",
+          "relation": "direct",
+          "scope": "prod",
+          "vulnerable": false
+        },
+        {
+          "name": "com.fasterxml.jackson.core:jackson-databind",
+          "version": "2.12.3",
+          "relation": "transitive",
+          "parent": "com.fasterxml.jackson.dataformat:jackson-dataformat-yaml",
+          "scope": "prod",
+          "vulnerable": true
+        },
+        {
+          "name": "com.fasterxml.jackson.core:jackson-core",
+          "version": "2.12.3",
+          "relation": "transitive",
+          "parent": "com.fasterxml.jackson.dataformat:jackson-dataformat-yaml",
+          "scope": "prod",
+          "vulnerable": true
+        },
+        {
+          "name": "com.fasterxml.jackson.core:jackson-annotations",
+          "version": "2.12.3",
+          "relation": "transitive",
+          "parent": "com.fasterxml.jackson.dataformat:jackson-dataformat-yaml",
+          "scope": "prod",
+          "vulnerable": false
+        },
+        {
+          "name": "junit:junit",
+          "version": "4.13.1",
+          "relation": "direct",
+          "scope": "dev",
+          "vulnerable": false
+        },
+        {
+          "name": "org.hamcrest:hamcrest-core",
+          "version": "1.3",
+          "relation": "transitive",
+          "parent": "junit:junit",
+          "scope": "dev",
+          "vulnerable": false
+        }
+      ],
+      "optional": [
+        "com.fasterxml.jackson:jackson-bom"
+      ]
+    },
+    "bom-platform": {
+      "packages": [
+        {
+          "name": "org.yaml:snakeyaml",
+          "version": "1.28",
+          "relation": "direct",
+          "scope": "prod",
+          "vulnerable": true
+        },
+        {
+          "name": "org.apache.logging.log4j:log4j-slf4j-impl",
+          "version": "2.14.1",
+          "relation": "direct",
+          "scope": "prod",
+          "vulnerable": false
+        },
+        {
+          "name": "org.slf4j:slf4j-api",
+          "version": "1.7.25",
+          "relation": "transitive",
+          "parent": "org.apache.logging.log4j:log4j-slf4j-impl",
+          "scope": "prod",
+          "vulnerable": false
+        },
+        {
+          "name": "org.apache.logging.log4j:log4j-api",
+          "version": "2.14.1",
+          "relation": "transitive",
+          "parent": "org.apache.logging.log4j:log4j-slf4j-impl",
+          "scope": "prod",
+          "vulnerable": true
+        },
+        {
+          "name": "org.apache.logging.log4j:log4j-core",
+          "version": "2.14.1",
+          "relation": "transitive",
+          "parent": "org.apache.logging.log4j:log4j-slf4j-impl",
+          "scope": "prod",
+          "vulnerable": true
+        },
+        {
+          "name": "org.apache.commons:commons-lang3",
+          "version": "3.18.0",
+          "relation": "direct",
+          "scope": "prod",
+          "vulnerable": false
+        },
+        {
+          "name": "com.h2database:h2",
+          "version": "1.4.199",
+          "relation": "direct",
+          "scope": "prod",
+          "vulnerable": true
+        },
+        {
+          "name": "junit:junit",
+          "version": "4.12",
+          "relation": "direct",
+          "scope": "dev",
+          "vulnerable": true
+        },
+        {
+          "name": "org.hamcrest:hamcrest-core",
+          "version": "1.3",
+          "relation": "transitive",
+          "parent": "junit:junit",
+          "scope": "dev",
+          "vulnerable": false
+        }
+      ],
+      "optional": [
+        "org.apache.logging.log4j:log4j-bom"
+      ]
+    },
+    "multi-module": {
+      "packages": [
+        {
+          "name": "org.yaml:snakeyaml",
+          "version": "1.29",
+          "relation": "direct",
+          "scope": "prod",
+          "vulnerable": true
+        },
+        {
+          "name": "org.apache.logging.log4j:log4j-slf4j-impl",
+          "version": "2.14.1",
+          "relation": "direct",
+          "scope": "prod",
+          "vulnerable": false
+        },
+        {
+          "name": "org.slf4j:slf4j-api",
+          "version": "1.7.25",
+          "relation": "transitive",
+          "parent": "org.apache.logging.log4j:log4j-slf4j-impl",
+          "scope": "prod",
+          "vulnerable": false
+        },
+        {
+          "name": "org.apache.logging.log4j:log4j-api",
+          "version": "2.14.1",
+          "relation": "transitive",
+          "parent": "org.apache.logging.log4j:log4j-slf4j-impl",
+          "scope": "prod",
+          "vulnerable": true
+        },
+        {
+          "name": "org.apache.logging.log4j:log4j-core",
+          "version": "2.14.1",
+          "relation": "transitive",
+          "parent": "org.apache.logging.log4j:log4j-slf4j-impl",
+          "scope": "prod",
+          "vulnerable": true
+        },
+        {
+          "name": "org.apache.commons:commons-lang3",
+          "version": "3.18.0",
+          "relation": "direct",
+          "scope": "prod",
+          "vulnerable": false
+        },
+        {
+          "name": "com.h2database:h2",
+          "version": "1.4.199",
+          "relation": "direct",
+          "scope": "prod",
+          "vulnerable": true
+        },
+        {
+          "name": "junit:junit",
+          "version": "4.12",
+          "relation": "direct",
+          "scope": "dev",
+          "vulnerable": true
+        },
+        {
+          "name": "org.hamcrest:hamcrest-core",
+          "version": "1.3",
+          "relation": "transitive",
+          "parent": "junit:junit",
+          "scope": "dev",
+          "vulnerable": false
+        }
+      ]
+    },
+    "dynamic-lock": {
+      "packages": [
+        {
+          "name": "org.yaml:snakeyaml",
+          "version": "1.30",
+          "relation": "direct",
+          "scope": "prod",
+          "vulnerable": true
+        },
+        {
+          "name": "org.apache.logging.log4j:log4j-slf4j-impl",
+          "version": "2.14.1",
+          "relation": "direct",
+          "scope": "prod",
+          "vulnerable": false
+        },
+        {
+          "name": "org.slf4j:slf4j-api",
+          "version": "1.7.25",
+          "relation": "transitive",
+          "parent": "org.apache.logging.log4j:log4j-slf4j-impl",
+          "scope": "prod",
+          "vulnerable": false
+        },
+        {
+          "name": "org.apache.logging.log4j:log4j-api",
+          "version": "2.14.1",
+          "relation": "transitive",
+          "parent": "org.apache.logging.log4j:log4j-slf4j-impl",
+          "scope": "prod",
+          "vulnerable": true
+        },
+        {
+          "name": "org.apache.logging.log4j:log4j-core",
+          "version": "2.14.1",
+          "relation": "transitive",
+          "parent": "org.apache.logging.log4j:log4j-slf4j-impl",
+          "scope": "prod",
+          "vulnerable": true
+        },
+        {
+          "name": "org.apache.commons:commons-lang3",
+          "version": "3.18.0",
+          "relation": "direct",
+          "scope": "prod",
+          "vulnerable": false
+        },
+        {
+          "name": "com.h2database:h2",
+          "version": "1.4.199",
+          "relation": "direct",
+          "scope": "prod",
+          "vulnerable": true
+        },
+        {
+          "name": "junit:junit",
+          "version": "4.12",
+          "relation": "direct",
+          "scope": "dev",
+          "vulnerable": true
+        },
+        {
+          "name": "org.hamcrest:hamcrest-core",
+          "version": "1.3",
+          "relation": "transitive",
+          "parent": "junit:junit",
+          "scope": "dev",
+          "vulnerable": false
+        }
+      ]
+    }
+  }
+}
