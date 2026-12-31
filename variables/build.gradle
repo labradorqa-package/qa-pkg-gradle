@@ -4,6 +4,7 @@ plugins {
 
 repositories {
     mavenCentral()
+    maven { url = uri("https://maven-central.storage-download.googleapis.com/maven2/") } // Maven Central 이 막힌 네트워크용 예비(같은 내용의 공개 미러)
 }
 
 ext {

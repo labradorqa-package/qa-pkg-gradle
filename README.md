@@ -19,4 +19,4 @@ Gradle 작성법별로 분석 결과가 맞는지 확인하는 시드입니다. 
 
     python3 tools/check.py <스캔 결과 zip 또는 libraryOutput.json> [--no-dev]
 
-Maven Central 이 막힌 네트워크에서는 `gradle -I tools/mirror.init.gradle dependencies` 로 계산합니다.
+각 빌드 파일은 `mavenCentral()` 다음에 같은 내용의 공개 미러를 예비로 적어 둡니다. Maven Central 이 막힌 네트워크에서도 하위 의존성까지 받기 위해서이며, 정답은 어느 쪽에서 받아도 같습니다.
